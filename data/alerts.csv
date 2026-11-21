@@ -1,0 +1,216 @@
+timestamp,user_id,city,device,risk,reasons
+2026-10-06 02:26:00.000000,user_1,Moscow,dev_attacker_4,100.0,"new device, unusual location, odd login hour"
+2026-10-06 02:27:00.000000,user_1,Moscow,dev_attacker_4,95.1,"new device, unusual location, odd login hour"
+2026-10-06 02:28:00.000000,user_1,Moscow,dev_attacker_4,100.0,"new device, unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-06 02:29:00.000000,user_1,Moscow,dev_attacker_4,100.0,"new device, unusual location, 4 failed logins in 1h, odd login hour, high login frequency"
+2026-10-06 08:55:39.469366,user_1,Bengaluru,dev_1_0,74.7,impossible travel
+2026-10-17 01:04:00.000000,user_1,New York,dev_attacker_1,100.0,"unusual location, impossible travel, odd login hour"
+2026-10-17 01:05:00.000000,user_1,New York,dev_attacker_1,70.6,"unusual location, odd login hour"
+2026-10-17 01:06:00.000000,user_1,New York,dev_attacker_1,90.9,"unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-17 01:07:00.000000,user_1,New York,dev_attacker_1,100.0,"unusual location, 4 failed logins in 1h, odd login hour, high login frequency"
+2026-10-17 01:08:00.000000,user_1,New York,dev_attacker_1,100.0,"unusual location, 4 failed logins in 1h, odd login hour, high login frequency"
+2026-10-17 06:14:32.822507,user_1,Bengaluru,dev_1_0,78.2,impossible travel
+2026-10-18 02:21:00.000000,user_1,London,dev_attacker_5,100.0,"new device, unusual location, odd login hour"
+2026-10-18 06:45:58.897039,user_1,Bengaluru,dev_1_0,75.0,impossible travel
+2026-10-06 01:19:00.000000,user_12,New York,dev_attacker_1,100.0,"new device, unusual location, impossible travel, odd login hour"
+2026-10-06 01:20:00.000000,user_12,New York,dev_attacker_1,95.1,"new device, unusual location, odd login hour"
+2026-10-06 01:21:00.000000,user_12,New York,dev_attacker_1,96.0,"new device, unusual location, odd login hour"
+2026-10-06 18:59:35.092037,user_12,Delhi,dev_12_0,77.5,impossible travel
+2026-10-12 02:50:00.000000,user_13,London,dev_attacker_3,100.0,"new device, unusual location, odd login hour"
+2026-10-12 02:51:00.000000,user_13,London,dev_attacker_3,95.1,"new device, unusual location, odd login hour"
+2026-10-12 03:11:00.000000,user_13,London,dev_attacker_3,100.0,"new device, unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-12 03:12:00.000000,user_13,London,dev_attacker_3,100.0,"new device, unusual location, 3 failed logins in 1h, odd login hour, high login frequency"
+2026-10-12 09:16:18.650909,user_13,Mumbai,dev_13_0,74.8,impossible travel
+2026-10-20 01:14:00.000000,user_13,Moscow,dev_attacker_1,99.7,"new device, unusual location, odd login hour"
+2026-10-20 01:15:00.000000,user_13,Moscow,dev_attacker_1,95.1,"new device, unusual location, odd login hour"
+2026-10-20 01:16:00.000000,user_13,Moscow,dev_attacker_1,100.0,"new device, unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-20 08:12:28.020092,user_13,Mumbai,dev_13_0,73.9,impossible travel
+2026-10-13 04:47:00.000000,user_14,New York,dev_attacker_4,100.0,"new device, unusual location, impossible travel, odd login hour"
+2026-10-13 04:48:00.000000,user_14,New York,dev_attacker_4,96.5,"new device, unusual location, odd login hour"
+2026-10-13 14:14:16.485843,user_14,Mumbai,dev_14_0,77.4,impossible travel
+2026-10-24 03:02:00.000000,user_14,London,dev_attacker_5,100.0,"unusual location, impossible travel, odd login hour"
+2026-10-24 03:03:00.000000,user_14,London,dev_attacker_5,70.6,"unusual location, odd login hour"
+2026-10-24 03:04:00.000000,user_14,London,dev_attacker_5,90.9,"unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-24 03:05:00.000000,user_14,London,dev_attacker_5,100.0,"unusual location, 4 failed logins in 1h, odd login hour, high login frequency"
+2026-10-24 03:06:00.000000,user_14,London,dev_attacker_5,100.0,"unusual location, 4 failed logins in 1h, odd login hour, high login frequency"
+2026-10-24 11:34:38.665188,user_14,Mumbai,dev_14_0,74.8,impossible travel
+2026-10-25 03:56:00.000000,user_14,Moscow,dev_attacker_3,99.7,"new device, unusual location, odd login hour"
+2026-10-25 03:57:00.000000,user_14,Moscow,dev_attacker_3,95.1,"new device, unusual location, odd login hour"
+2026-10-25 03:58:00.000000,user_14,Moscow,dev_attacker_3,100.0,"new device, unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-25 11:58:17.162632,user_14,Mumbai,dev_14_0,73.9,impossible travel
+2026-10-29 01:50:00.000000,user_14,New York,dev_attacker_5,100.0,"unusual location, impossible travel, odd login hour"
+2026-10-29 11:50:08.002875,user_14,Mumbai,dev_14_0,77.4,impossible travel
+2026-10-28 04:04:00.000000,user_15,London,dev_attacker_2,100.0,"new device, unusual location, impossible travel, odd login hour"
+2026-10-28 04:05:00.000000,user_15,London,dev_attacker_2,96.5,"new device, unusual location, odd login hour"
+2026-10-23 04:58:00.000000,user_16,Moscow,dev_attacker_4,100.0,"new device, unusual location, odd login hour"
+2026-10-17 04:30:00.000000,user_17,Moscow,dev_attacker_5,99.8,"new device, unusual location, odd login hour"
+2026-10-17 04:31:00.000000,user_17,Moscow,dev_attacker_5,95.1,"new device, unusual location, odd login hour"
+2026-10-17 04:32:00.000000,user_17,Moscow,dev_attacker_5,100.0,"new device, unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-17 04:33:00.000000,user_17,Moscow,dev_attacker_5,100.0,"new device, unusual location, 3 failed logins in 1h, odd login hour, high login frequency"
+2026-10-17 08:40:22.643129,user_17,Delhi,dev_17_0,73.4,impossible travel
+2026-10-07 03:29:00.000000,user_18,Moscow,dev_attacker_4,100.0,"new device, unusual location, impossible travel, odd login hour"
+2026-10-20 02:40:00.000000,user_19,Moscow,dev_attacker_3,100.0,"new device, unusual location, impossible travel, odd login hour"
+2026-10-27 02:24:00.000000,user_2,Moscow,dev_attacker_1,100.0,"new device, unusual location, odd login hour"
+2026-10-27 02:25:00.000000,user_2,Moscow,dev_attacker_1,95.1,"new device, unusual location, odd login hour"
+2026-10-27 02:26:00.000000,user_2,Moscow,dev_attacker_1,100.0,"new device, unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-27 09:27:40.921227,user_2,Bengaluru,dev_2_1,74.7,impossible travel
+2026-10-20 02:23:00.000000,user_20,New York,dev_attacker_2,100.0,"unusual location, impossible travel, odd login hour"
+2026-10-20 02:24:00.000000,user_20,New York,dev_attacker_2,70.6,"unusual location, odd login hour"
+2026-10-20 02:25:00.000000,user_20,New York,dev_attacker_2,90.9,"unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-20 02:26:00.000000,user_20,New York,dev_attacker_2,100.0,"unusual location, 4 failed logins in 1h, odd login hour, high login frequency"
+2026-10-20 02:27:00.000000,user_20,New York,dev_attacker_2,100.0,"unusual location, 5 failed logins in 1h, odd login hour, high login frequency"
+2026-10-20 06:22:04.492397,user_20,Delhi,dev_20_0,77.5,impossible travel
+2026-10-25 03:18:00.000000,user_20,New York,dev_attacker_1,100.0,"unusual location, impossible travel, odd login hour"
+2026-10-25 03:19:00.000000,user_20,New York,dev_attacker_1,70.6,"unusual location, odd login hour"
+2026-10-25 03:20:00.000000,user_20,New York,dev_attacker_1,90.9,"unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-25 03:21:00.000000,user_20,New York,dev_attacker_1,100.0,"unusual location, 4 failed logins in 1h, odd login hour, high login frequency"
+2026-10-25 03:22:00.000000,user_20,New York,dev_attacker_1,100.0,"unusual location, 5 failed logins in 1h, odd login hour, high login frequency"
+2026-10-25 06:08:18.951990,user_20,Delhi,dev_20_0,77.5,impossible travel
+2026-10-14 04:52:00.000000,user_21,London,dev_attacker_1,100.0,"new device, unusual location, impossible travel, odd login hour"
+2026-10-14 04:53:00.000000,user_21,London,dev_attacker_1,96.5,"new device, unusual location, odd login hour"
+2026-10-14 18:24:14.863251,user_21,Bengaluru,dev_21_0,75.0,impossible travel
+2026-10-25 03:26:00.000000,user_22,New York,dev_attacker_2,100.0,"new device, unusual location, impossible travel, odd login hour"
+2026-10-25 09:09:18.468468,user_22,Mumbai,dev_22_0,77.4,impossible travel
+2026-10-26 01:29:00.000000,user_22,Moscow,dev_attacker_3,75.1,"unusual location, odd login hour"
+2026-10-26 01:30:00.000000,user_22,Moscow,dev_attacker_3,70.6,"unusual location, odd login hour"
+2026-10-26 01:31:00.000000,user_22,Moscow,dev_attacker_3,90.9,"unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-26 01:32:00.000000,user_22,Moscow,dev_attacker_3,100.0,"unusual location, 4 failed logins in 1h, odd login hour, high login frequency"
+2026-10-26 01:33:00.000000,user_22,Moscow,dev_attacker_3,100.0,"unusual location, 4 failed logins in 1h, odd login hour, high login frequency"
+2026-10-26 09:04:51.353596,user_22,Mumbai,dev_22_0,73.9,impossible travel
+2026-10-18 01:39:00.000000,user_25,New York,dev_attacker_2,100.0,"unusual location, impossible travel, odd login hour"
+2026-10-18 01:40:00.000000,user_25,New York,dev_attacker_2,70.6,"unusual location, odd login hour"
+2026-10-18 01:41:00.000000,user_25,New York,dev_attacker_2,90.9,"unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-18 01:42:00.000000,user_25,New York,dev_attacker_2,100.0,"unusual location, 4 failed logins in 1h, odd login hour, high login frequency"
+2026-10-18 01:43:00.000000,user_25,New York,dev_attacker_2,100.0,"unusual location, 5 failed logins in 1h, odd login hour, high login frequency"
+2026-10-18 10:36:49.531089,user_25,Mumbai,dev_25_0,77.4,impossible travel
+2026-10-25 03:24:00.000000,user_25,London,dev_attacker_1,100.0,"new device, unusual location, odd login hour"
+2026-10-25 10:01:01.766082,user_25,Mumbai,dev_25_0,74.8,impossible travel
+2026-10-28 03:20:00.000000,user_25,Moscow,dev_attacker_4,99.7,"new device, unusual location, odd login hour"
+2026-10-28 03:21:00.000000,user_25,Moscow,dev_attacker_4,95.1,"new device, unusual location, odd login hour"
+2026-10-28 09:11:09.605211,user_25,Mumbai,dev_25_0,73.9,impossible travel
+2026-10-14 01:43:00.000000,user_27,Moscow,dev_attacker_4,100.0,"new device, unusual location, impossible travel, odd login hour"
+2026-10-14 01:44:00.000000,user_27,Moscow,dev_attacker_4,95.1,"new device, unusual location, odd login hour"
+2026-10-14 01:45:00.000000,user_27,Moscow,dev_attacker_4,100.0,"new device, unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-14 01:46:00.000000,user_27,Moscow,dev_attacker_4,100.0,"new device, unusual location, 3 failed logins in 1h, odd login hour, high login frequency"
+2026-10-26 02:58:00.000000,user_27,London,dev_attacker_3,100.0,"unusual location, impossible travel, odd login hour"
+2026-10-26 02:59:00.000000,user_27,London,dev_attacker_3,70.6,"unusual location, odd login hour"
+2026-10-26 03:00:00.000000,user_27,London,dev_attacker_3,90.9,"unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-26 03:01:00.000000,user_27,London,dev_attacker_3,100.0,"unusual location, 4 failed logins in 1h, odd login hour, high login frequency"
+2026-10-26 03:02:00.000000,user_27,London,dev_attacker_3,100.0,"unusual location, 5 failed logins in 1h, odd login hour, high login frequency"
+2026-10-26 15:26:07.189963,user_27,Bengaluru,dev_27_0,75.0,impossible travel
+2026-10-08 01:43:00.000000,user_28,London,dev_attacker_5,100.0,"new device, unusual location, impossible travel, odd login hour"
+2026-10-08 16:21:02.575077,user_28,Bengaluru,dev_28_0,75.0,impossible travel
+2026-10-08 02:50:00.000000,user_29,London,dev_attacker_3,100.0,"unusual location, impossible travel, odd login hour"
+2026-10-08 02:51:00.000000,user_29,London,dev_attacker_3,70.6,"unusual location, odd login hour"
+2026-10-08 02:52:00.000000,user_29,London,dev_attacker_3,90.9,"unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-08 02:53:00.000000,user_29,London,dev_attacker_3,100.0,"unusual location, 4 failed logins in 1h, odd login hour, high login frequency"
+2026-10-08 02:54:00.000000,user_29,London,dev_attacker_3,100.0,"unusual location, 5 failed logins in 1h, odd login hour, high login frequency"
+2026-10-08 08:51:28.197238,user_29,Bengaluru,dev_29_0,75.0,impossible travel
+2026-10-21 02:58:00.000000,user_3,London,dev_attacker_2,100.0,"new device, unusual location, impossible travel, odd login hour"
+2026-10-21 02:59:00.000000,user_3,London,dev_attacker_2,96.5,"new device, unusual location, odd login hour"
+2026-10-25 03:41:00.000000,user_30,London,dev_attacker_1,100.0,"new device, unusual location, impossible travel, odd login hour"
+2026-10-25 10:38:52.792641,user_30,Mumbai,dev_30_0,74.8,impossible travel
+2026-10-14 03:53:00.000000,user_31,Moscow,dev_attacker_4,100.0,"new device, unusual location, impossible travel, odd login hour"
+2026-10-14 03:54:00.000000,user_31,Moscow,dev_attacker_4,95.1,"new device, unusual location, odd login hour"
+2026-10-14 03:55:00.000000,user_31,Moscow,dev_attacker_4,100.0,"new device, unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-17 01:17:00.000000,user_32,New York,dev_attacker_5,100.0,"new device, unusual location, impossible travel, odd login hour"
+2026-10-17 01:18:00.000000,user_32,New York,dev_attacker_5,96.5,"new device, unusual location, odd login hour"
+2026-10-17 12:20:26.784354,user_32,Mumbai,dev_32_0,77.4,impossible travel
+2026-10-12 02:04:00.000000,user_36,Moscow,dev_attacker_2,100.0,"new device, unusual location, impossible travel, odd login hour"
+2026-10-13 02:12:00.000000,user_36,London,dev_attacker_2,100.0,"new device, unusual location, impossible travel, odd login hour"
+2026-10-13 02:13:00.000000,user_36,London,dev_attacker_2,95.1,"new device, unusual location, odd login hour"
+2026-10-13 02:14:00.000000,user_36,London,dev_attacker_2,100.0,"new device, unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-13 13:05:09.562799,user_36,Bengaluru,dev_36_0,75.0,impossible travel
+2026-10-13 03:12:00.000000,user_37,Moscow,dev_attacker_1,75.5,"unusual location, odd login hour"
+2026-10-13 03:13:00.000000,user_37,Moscow,dev_attacker_1,70.6,"unusual location, odd login hour"
+2026-10-13 03:14:00.000000,user_37,Moscow,dev_attacker_1,90.9,"unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-13 03:15:00.000000,user_37,Moscow,dev_attacker_1,100.0,"unusual location, 4 failed logins in 1h, odd login hour, high login frequency"
+2026-10-13 03:16:00.000000,user_37,Moscow,dev_attacker_1,100.0,"unusual location, 5 failed logins in 1h, odd login hour, high login frequency"
+2026-10-13 08:27:26.249191,user_37,Bengaluru,dev_37_1,74.7,impossible travel
+2026-10-16 01:58:00.000000,user_39,Moscow,dev_attacker_2,100.0,"new device, unusual location, impossible travel, odd login hour"
+2026-10-24 02:31:00.000000,user_39,Moscow,dev_attacker_5,100.0,"new device, unusual location, impossible travel, odd login hour"
+2026-10-24 02:32:00.000000,user_39,Moscow,dev_attacker_5,95.1,"new device, unusual location, odd login hour"
+2026-10-24 02:33:00.000000,user_39,Moscow,dev_attacker_5,100.0,"new device, unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-24 02:34:00.000000,user_39,Moscow,dev_attacker_5,100.0,"new device, unusual location, 4 failed logins in 1h, odd login hour, high login frequency"
+2026-10-16 02:04:00.000000,user_4,Moscow,dev_attacker_5,100.0,"unusual location, impossible travel, odd login hour"
+2026-10-16 02:05:00.000000,user_4,Moscow,dev_attacker_5,70.6,"unusual location, odd login hour"
+2026-10-16 02:06:00.000000,user_4,Moscow,dev_attacker_5,90.9,"unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-16 02:07:00.000000,user_4,Moscow,dev_attacker_5,100.0,"unusual location, 4 failed logins in 1h, odd login hour, high login frequency"
+2026-10-26 03:55:00.000000,user_4,London,dev_attacker_5,100.0,"unusual location, impossible travel, odd login hour"
+2026-10-26 03:56:00.000000,user_4,London,dev_attacker_5,70.6,"unusual location, odd login hour"
+2026-10-26 03:57:00.000000,user_4,London,dev_attacker_5,90.9,"unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-26 03:58:00.000000,user_4,London,dev_attacker_5,100.0,"unusual location, 4 failed logins in 1h, odd login hour, high login frequency"
+2026-10-26 03:59:00.000000,user_4,London,dev_attacker_5,100.0,"unusual location, 5 failed logins in 1h, odd login hour, high login frequency"
+2026-10-26 16:13:35.371075,user_4,Delhi,dev_4_0,74.8,impossible travel
+2026-10-06 04:24:00.000000,user_40,New York,dev_attacker_4,100.0,"unusual location, impossible travel, odd login hour"
+2026-10-06 04:25:00.000000,user_40,New York,dev_attacker_4,70.6,"unusual location, odd login hour"
+2026-10-06 04:26:00.000000,user_40,New York,dev_attacker_4,90.9,"unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-06 04:27:00.000000,user_40,New York,dev_attacker_4,100.0,"unusual location, 4 failed logins in 1h, odd login hour, high login frequency"
+2026-10-06 04:28:00.000000,user_40,New York,dev_attacker_4,100.0,"unusual location, 5 failed logins in 1h, odd login hour, high login frequency"
+2026-10-06 15:43:12.006725,user_40,Bengaluru,dev_40_1,78.2,impossible travel
+2026-10-19 01:07:00.000000,user_40,London,dev_attacker_2,100.0,"new device, unusual location, impossible travel, odd login hour"
+2026-10-19 01:08:00.000000,user_40,London,dev_attacker_2,96.5,"new device, unusual location, odd login hour"
+2026-10-19 16:32:57.556376,user_40,Bengaluru,dev_40_0,75.0,impossible travel
+2026-10-16 03:15:00.000000,user_41,London,dev_attacker_4,100.0,"new device, unusual location, odd login hour"
+2026-10-16 03:16:00.000000,user_41,London,dev_attacker_4,95.1,"new device, unusual location, odd login hour"
+2026-10-16 10:09:12.566703,user_41,Mumbai,dev_41_0,74.8,impossible travel
+2026-10-18 01:55:00.000000,user_41,New York,dev_attacker_5,100.0,"unusual location, impossible travel, odd login hour"
+2026-10-18 01:56:00.000000,user_41,New York,dev_attacker_5,70.6,"unusual location, odd login hour"
+2026-10-18 01:57:00.000000,user_41,New York,dev_attacker_5,90.9,"unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-18 01:58:00.000000,user_41,New York,dev_attacker_5,100.0,"unusual location, 4 failed logins in 1h, odd login hour, high login frequency"
+2026-10-18 01:59:00.000000,user_41,New York,dev_attacker_5,100.0,"unusual location, 4 failed logins in 1h, odd login hour, high login frequency"
+2026-10-18 09:35:30.538219,user_41,Mumbai,dev_41_0,77.4,impossible travel
+2026-10-20 01:05:00.000000,user_41,London,dev_attacker_1,100.0,"new device, unusual location, impossible travel, odd login hour"
+2026-10-20 01:06:00.000000,user_41,London,dev_attacker_1,95.1,"new device, unusual location, odd login hour"
+2026-10-20 01:07:00.000000,user_41,London,dev_attacker_1,100.0,"new device, unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-20 01:08:00.000000,user_41,London,dev_attacker_1,100.0,"new device, unusual location, 3 failed logins in 1h, odd login hour, high login frequency"
+2026-10-20 09:45:22.473485,user_41,Mumbai,dev_41_0,74.8,impossible travel
+2026-10-26 01:34:00.000000,user_42,London,dev_attacker_4,100.0,"new device, unusual location, odd login hour"
+2026-10-26 09:03:19.677500,user_42,Delhi,dev_42_0,74.8,impossible travel
+2026-10-30 03:19:00.000000,user_42,Moscow,dev_attacker_5,99.8,"new device, unusual location, odd login hour"
+2026-10-30 03:20:00.000000,user_42,Moscow,dev_attacker_5,96.5,"new device, unusual location, odd login hour"
+2026-10-30 08:21:40.508515,user_42,Delhi,dev_42_0,73.4,impossible travel
+2026-10-09 02:48:00.000000,user_44,Moscow,dev_attacker_2,100.0,"new device, unusual location, impossible travel, odd login hour"
+2026-10-09 02:49:00.000000,user_44,Moscow,dev_attacker_2,95.1,"new device, unusual location, odd login hour"
+2026-10-09 02:50:00.000000,user_44,Moscow,dev_attacker_2,100.0,"new device, unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-10 01:15:00.000000,user_44,Moscow,dev_attacker_5,100.0,"new device, unusual location, impossible travel, odd login hour"
+2026-10-23 04:00:00.000000,user_44,New York,dev_attacker_1,100.0,"new device, unusual location, impossible travel, odd login hour"
+2026-10-23 04:01:00.000000,user_44,New York,dev_attacker_1,95.1,"new device, unusual location, odd login hour"
+2026-10-23 04:02:00.000000,user_44,New York,dev_attacker_1,96.0,"new device, unusual location, odd login hour"
+2026-10-23 19:18:16.082465,user_44,Bengaluru,dev_44_0,78.2,impossible travel
+2026-10-08 02:03:00.000000,user_45,New York,dev_attacker_1,100.0,"new device, unusual location, impossible travel, odd login hour"
+2026-10-08 02:04:00.000000,user_45,New York,dev_attacker_1,95.1,"new device, unusual location, odd login hour"
+2026-10-08 02:05:00.000000,user_45,New York,dev_attacker_1,100.0,"new device, unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-08 16:01:32.831542,user_45,Bengaluru,dev_45_0,78.2,impossible travel
+2026-10-28 04:38:00.000000,user_45,Moscow,dev_attacker_3,75.5,"unusual location, odd login hour"
+2026-10-28 04:39:00.000000,user_45,Moscow,dev_attacker_3,70.6,"unusual location, odd login hour"
+2026-10-28 04:40:00.000000,user_45,Moscow,dev_attacker_3,90.9,"unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-28 04:41:00.000000,user_45,Moscow,dev_attacker_3,100.0,"unusual location, 4 failed logins in 1h, odd login hour, high login frequency"
+2026-10-28 04:42:00.000000,user_45,Moscow,dev_attacker_3,100.0,"unusual location, 5 failed logins in 1h, odd login hour, high login frequency"
+2026-10-17 02:05:00.000000,user_46,Moscow,dev_attacker_3,74.6,"unusual location, odd login hour"
+2026-10-17 02:06:00.000000,user_46,Moscow,dev_attacker_3,69.6,"unusual location, odd login hour"
+2026-10-20 03:15:00.000000,user_46,Moscow,dev_attacker_3,74.6,"unusual location, odd login hour"
+2026-10-20 03:16:00.000000,user_46,Moscow,dev_attacker_3,70.6,"unusual location, odd login hour"
+2026-10-20 03:17:00.000000,user_46,Moscow,dev_attacker_3,71.1,"unusual location, odd login hour"
+2026-10-07 02:03:00.000000,user_49,New York,dev_attacker_4,100.0,"unusual location, impossible travel, odd login hour"
+2026-10-07 02:04:00.000000,user_49,New York,dev_attacker_4,70.6,"unusual location, odd login hour"
+2026-10-07 02:05:00.000000,user_49,New York,dev_attacker_4,90.9,"unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-07 02:06:00.000000,user_49,New York,dev_attacker_4,100.0,"unusual location, 4 failed logins in 1h, odd login hour, high login frequency"
+2026-10-07 02:07:00.000000,user_49,New York,dev_attacker_4,100.0,"unusual location, 4 failed logins in 1h, odd login hour, high login frequency"
+2026-10-07 18:54:48.229604,user_49,Bengaluru,dev_49_0,78.2,impossible travel
+2026-10-25 02:54:00.000000,user_49,Moscow,dev_attacker_3,100.0,"new device, unusual location, impossible travel, odd login hour"
+2026-10-25 02:55:00.000000,user_49,Moscow,dev_attacker_3,96.5,"new device, unusual location, odd login hour"
+2026-10-26 01:01:00.000000,user_5,New York,dev_attacker_4,100.0,"new device, unusual location, impossible travel, odd login hour"
+2026-10-26 06:48:51.238632,user_5,Mumbai,dev_5_0,77.4,impossible travel
+2026-10-18 01:53:00.000000,user_6,London,dev_attacker_5,100.0,"new device, unusual location, odd login hour"
+2026-10-18 01:54:00.000000,user_6,London,dev_attacker_5,95.1,"new device, unusual location, odd login hour"
+2026-10-18 01:55:00.000000,user_6,London,dev_attacker_5,100.0,"new device, unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-18 09:40:47.764547,user_6,Delhi,dev_6_0,74.8,impossible travel
+2026-10-06 01:37:00.000000,user_7,London,dev_attacker_5,100.0,"new device, unusual location, impossible travel, odd login hour"
+2026-10-06 01:38:00.000000,user_7,London,dev_attacker_5,95.1,"new device, unusual location, odd login hour"
+2026-10-06 15:28:27.633484,user_7,Bengaluru,dev_7_0,75.0,impossible travel
+2026-10-07 01:08:00.000000,user_9,New York,dev_attacker_5,100.0,"new device, unusual location, impossible travel, odd login hour"
+2026-10-07 01:09:00.000000,user_9,New York,dev_attacker_5,95.1,"new device, unusual location, odd login hour"
+2026-10-07 01:10:00.000000,user_9,New York,dev_attacker_5,100.0,"new device, unusual location, 3 failed logins in 1h, odd login hour"
+2026-10-07 01:11:00.000000,user_9,New York,dev_attacker_5,100.0,"new device, unusual location, 4 failed logins in 1h, odd login hour, high login frequency"
+2026-10-07 20:43:28.322088,user_9,Mumbai,dev_9_1,77.4,impossible travel
