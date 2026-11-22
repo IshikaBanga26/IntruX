@@ -1,0 +1,14 @@
+timestamp,user_id,city,device,risk,reasons,level
+2026-11-22 22:30:07.613884,user_1,Bengaluru,dev_1_0,0,,Low
+2026-11-22 22:30:50.011241,user_1,Bengaluru,dev_1_0,0,,Low
+2026-11-22 22:31:01.877800,user_1,Bengaluru,dev_1_0,20,3 failed attempts,Low
+2026-11-22 22:31:04.516058,user_1,Bengaluru,dev_1_0,20,4 failed attempts,Low
+2026-11-22 22:31:05.610973,user_1,Bengaluru,dev_1_0,20,5 failed attempts,Low
+2026-11-22 22:31:06.414601,user_1,Bengaluru,dev_1_0,20,6 failed attempts,Low
+2026-11-22 22:31:07.183735,user_1,Bengaluru,dev_1_0,20,7 failed attempts,Low
+2026-11-22 22:31:08.068676,user_1,Bengaluru,dev_1_0,20,8 failed attempts,Low
+2026-11-22 22:31:15.653997,user_1,Bengaluru,dev_1_0,20,9 failed attempts,Low
+2026-11-22 22:31:16.460915,user_1,Bengaluru,dev_1_0,20,10 failed attempts,Low
+2026-11-22 22:31:17.583832,user_1,Bengaluru,dev_1_0,20,11 failed attempts,Low
+2026-11-22 22:31:22.318290,user_1,London,dev_1_0,50,"unusual location (usual: Bengaluru), 12 failed attempts",Medium
+2026-11-22 22:31:26.417315,user_1,London,dev_1_0,75,"unusual location (usual: Bengaluru), foreign login at odd hour, odd login hour, 13 failed attempts",High
