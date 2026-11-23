@@ -22,7 +22,7 @@ st.set_page_config(
 # ---------------------------------------------------------------------------
 # Design tokens
 # ---------------------------------------------------------------------------
-INK, MUTED, LINE, BRAND = "#8B00D5", "#2563EB", "#111827", "#60A5FA"
+INK, MUTED, LINE, BRAND = "#1B2733", "#5E6B78", "#DCE2E8", "#234E70"
 LEVEL_COLOR = {"Low": "#2F7D5B", "Medium": "#B7791F", "High": "#B83A32"}
 LEVEL_SOFT = {"Low": "#E6F2EC", "Medium": "#F7EBD3", "High": "#F6DEDC"}
 LEVEL_ACTION = {
