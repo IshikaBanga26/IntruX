@@ -7,12 +7,6 @@ import streamlit as st
 
 from scoring import score_login
 
-# ---------------------------------------------------------------------------
-# Edit these two lines before presenting
-# ---------------------------------------------------------------------------
-STUDENT_NAME = "Your name"
-COURSE_INFO = "Course name, College name"
-
 st.set_page_config(
     page_title="IntruX | Account takeover detection",
     page_icon="🛡️",
@@ -97,6 +91,13 @@ header[data-testid="stHeader"] {{ background: transparent; }}
 .reasons {{ margin: 0; padding-left: 1.2rem; color: {INK}; line-height: 1.6; }}
 
 .hint {{ color: {MUTED}; font-size: 0.92rem; line-height: 1.55; padding: 1.2rem 0.2rem; }}
+
+[data-testid="stSidebar"] {{ background: #FFFFFF; }}
+[data-testid="stVerticalBlockBorderWrapper"] {{ background: #FFFFFF; border-radius: 12px; }}
+.kpi, .verdict {{ box-shadow: 0 1px 3px rgba(27, 39, 51, 0.06); }}
+.kpi {{ border-top: 3px solid {BRAND}; }}
+.stButton > button[kind="primary"] {{ border-radius: 8px; padding: 0.5rem 1.4rem; font-weight: 600; }}
+[data-testid="stSidebar"] [role="radiogroup"] label {{ padding: 0.35rem 0.2rem; }}
 </style>
 """,
     unsafe_allow_html=True,
@@ -295,10 +296,6 @@ with st.sidebar:
     )
     st.write("")
     page = st.radio("Go to", PAGES, label_visibility="collapsed")
-    html(
-        f'<div class="side-foot"><b>{STUDENT_NAME}</b><br>{COURSE_INFO}<br><br>'
-        "All data in this demo is simulated.</div>"
-    )
 
 # ---------------------------------------------------------------------------
 # Page: Overview
