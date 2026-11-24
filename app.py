@@ -98,6 +98,22 @@ header[data-testid="stHeader"] {{ background: transparent; }}
 .kpi {{ border-top: 3px solid {BRAND}; }}
 .stButton > button[kind="primary"] {{ border-radius: 8px; padding: 0.5rem 1.4rem; font-weight: 600; }}
 [data-testid="stSidebar"] [role="radiogroup"] label {{ padding: 0.35rem 0.2rem; }}
+
+.nav-line {{ border: none; border-top: 1px solid {LINE}; margin: 0.4rem 0 1.6rem 0; }}
+
+.st-key-nav [role="radiogroup"] {{ gap: 0.5rem; justify-content: flex-end; flex-wrap: wrap; }}
+.st-key-nav [role="radiogroup"] label {{
+    background: #FFFFFF; border: 1px solid {LINE}; border-radius: 999px;
+    padding: 0.4rem 1.1rem; margin: 0; cursor: pointer;
+}}
+.st-key-nav [role="radiogroup"] label > div:first-child {{ display: none; }}
+.st-key-nav [role="radiogroup"] label:has(input:checked) {{
+    background: {BRAND}; border-color: {BRAND};
+}}
+.st-key-nav [role="radiogroup"] label:has(input:checked) * {{ color: #FFFFFF !important; }}
+
+.page-foot {{ color: {MUTED}; font-size: 0.85rem; text-align: center; border-top: 1px solid {LINE}; padding-top: 1rem; margin-top: 2.5rem; }}
+.page-foot b {{ color: {INK}; font-weight: 600; }}
 </style>
 """,
     unsafe_allow_html=True,
@@ -284,18 +300,33 @@ all_users = sorted(df.user_id.unique(), key=lambda x: int(x.split("_")[1]))
 cities = sorted(df.city.unique())
 
 # ---------------------------------------------------------------------------
-# Sidebar
+# Top navigation
 # ---------------------------------------------------------------------------
 PAGES = ["Overview", "Investigate a user", "Check a login", "Live sign-in demo"]
+ICONS = {
+    "Overview": "Overview",
+    "Investigate a user": "Investigate",
+    "Check a login": "Check a login",
+    "Live sign-in demo": "Live demo",
+}
 
-with st.sidebar:
+brand_col, nav_col = st.columns([1, 2.4], vertical_alignment="center")
+with brand_col:
     html(
         '<div class="brand"><div class="brand-mark">I</div><div>'
         '<div class="brand-name">IntruX</div>'
         '<div class="brand-sub">Account takeover detection</div></div></div>'
     )
-    st.write("")
-    page = st.radio("Go to", PAGES, label_visibility="collapsed")
+with nav_col:
+    page = st.radio(
+        "Go to",
+        PAGES,
+        format_func=lambda p: ICONS[p],
+        horizontal=True,
+        label_visibility="collapsed",
+        key="nav",
+    )
+html('<hr class="nav-line">')
 
 # ---------------------------------------------------------------------------
 # Page: Overview
